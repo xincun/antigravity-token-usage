@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "token_usage": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/server.mjs"]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "token-usage",
+  "displayName": "Token Usage",
+  "version": "1.0.0",
+  "description": "Local Antigravity token usage monitor: inspect per-conversation, per-turn, and per-step uncached input, cache read, output tokens, and context window growth directly from local transcripts.",
+  "author": "xincun",
+  "homepage": "https://github.com/xincun/antigravity-token-usage",
+  "repository": "https://github.com/xincun/antigravity-token-usage",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Token 统计面板查看最近每次对话的 Token 消耗",
+    "分析最近一次对话每轮的上下文增长和缓存命中率",
+    "统计过去 7 天各模型消耗的输入与输出 Token"
+  ]
+}
